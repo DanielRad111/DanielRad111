@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Daniel!  <br>I'm a 21-year-old Computer Science student at the Technical University of Cluj-Napoca, passionate about software development and web technologies.<br><br>🌱 I'm always looking to learn new technologies and improve my skills in full-stack development.<br><br>📫 How to reach me: danielrad111@gmail.com<br>
+👋 Hi, I'm Daniel!  <br>I'm a 23-year-old Computer Science student at the Technical University of Cluj-Napoca, passionate about software development and web technologies.<br><br>🌱 I'm always looking to learn new technologies and improve my skills in full-stack development.<br><br>📫 How to reach me: danielrad111@gmail.com<br>
 
 
 ## 🌐 Socials:
